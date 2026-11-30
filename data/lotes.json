@@ -116,6 +116,14 @@
     "2026-11",
     "2026-S2"
    ]
+  },
+  {
+   "archivo": "lotes/2026-11-30-1247.json",
+   "sellado": "2026-11-30T12:47:31-05:00",
+   "nuevas": 2,
+   "actualizadas": 0,
+   "senales": 1,
+   "informes": []
   }
  ],
  "huellas": [
@@ -157,6 +165,7 @@
   "246392cf73b8c381f96927a3",
   "251f5d9d7318c6fac1785225",
   "262042ba5c72d457c088fa28",
+  "28ee1be639fdc1f564ffd5ea",
   "2e792b4e54b8125b171ff076",
   "2ea3788e10db9a620d0f3d81",
   "302c1172ab2b7b1676abc5ba",
@@ -193,6 +202,7 @@
   "5c84f93d100f0d256d25b7ea",
   "5c85d00db819434ebb7f701e",
   "5d8fd6d59cf81860da37c9b0",
+  "5e8dc3b78bf0463753ed4e9b",
   "5ed471560d728119d52f3954",
   "5f7cfbdddd25bf5203ee682a",
   "5fdb24d0603b4ff656a8f8a0",
@@ -309,6 +319,7 @@
   "e4a34d49c937740d187671de",
   "e6b7ca4ef7fa751db3709a24",
   "e783d3ead9dd4ba4d732689c",
+  "e7ee0dedbfaed287eaa3d27a",
   "e834137d77e76b00b7018b38",
   "e84405ea7663bf56a5e5448f",
   "e98ee6b48c82904e67e59219",
@@ -328,5 +339,5 @@
   "fef5b2cf8c9d48586bd464e5",
   "ff07237d525beba4925704f1"
  ],
- "ultima": "2026-11-30T06:52:00-05:00"
+ "ultima": "2026-11-30T12:47:31-05:00"
 }

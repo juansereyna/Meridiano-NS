@@ -246,6 +246,22 @@
    "actualizadas": 0,
    "senales": 0,
    "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-04-1250.json",
+   "sellado": "2026-12-04T12:50:41-05:00",
+   "nuevas": 6,
+   "actualizadas": 0,
+   "senales": 0,
+   "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-05-0647.json",
+   "sellado": "2026-12-05T06:47:13-05:00",
+   "nuevas": 1,
+   "actualizadas": 3,
+   "senales": 0,
+   "informes": []
   }
  ],
  "huellas": [
@@ -389,12 +405,14 @@
   "87c1f456629c8a4fee10d51b",
   "891b0b19e71a51df0f4ba90c",
   "8930424ce5533d96e5f2af5c",
+  "8a0e94cf52e9778eefb3b48a",
   "8a3a2665b6f6ac2e582373b9",
   "8c5512867cfc94329695ea0f",
   "918ce78ef9fd30fa3e407700",
   "938e028a1451c4d3bae2b38e",
   "94a6f542992c621df25dba6a",
   "95379d44c86898ade3c6be27",
+  "96c78dff42683898ab02e422",
   "99e774ef07726fb236977ac8",
   "9c6918e5fb61764854265f5b",
   "9d7ef30f951e5ab270bca8f2",
@@ -418,9 +436,11 @@
   "b1b8f3e44d30b9d3d63f21b9",
   "b27f6b3f4caaf7d085571382",
   "b43da231b7055056f797234d",
+  "b5bc12599086546b3525a30f",
   "b62f89c28cd5d91c82d7a405",
   "b720f87975b2cbf613392be3",
   "b77839d8dce10fc40dd1cef0",
+  "b89cd946c28bb72ae52928ec",
   "b8bc30e3404eb3afa8d1c1c1",
   "b9a3cf6733cd28a0525b312e",
   "ba75804d2d159ed5363035ff",
@@ -431,6 +451,7 @@
   "bee2fd6d87f77fa939c92b81",
   "bf1ba49528be8ea3c26b115b",
   "c04cf082ec159344bbfc3e66",
+  "c1058674542dec507dfa6924",
   "c128d97568bff787d982eae3",
   "c1291f7c59333c239d3547c0",
   "c15cade043ee31fbaa743bf7",
@@ -485,6 +506,7 @@
   "f1b2038a66ab55a79240e032",
   "f30076faaffded243cd27ff2",
   "f365b5c9974375c5658923d4",
+  "f4370947bf0fc88c9385445d",
   "f523204b53c86b42ff55734a",
   "f5f438d40ec50ab2cfc8bbde",
   "f6d8d4ea77fc2bb713992d84",
@@ -492,10 +514,11 @@
   "fb6c97871901ed390c2b6766",
   "fcf6be447e60f76070dfb8b3",
   "fe685e86f1e997cac123be14",
+  "fea72d7ad182e8cc2b0ef6e9",
   "fed097f560b3244d1a749983",
   "fef5b2cf8c9d48586bd464e5",
   "ff07237d525beba4925704f1",
   "ff3ad81dc80b01fade3c8092"
  ],
- "ultima": "2026-12-04T12:46:53-05:00"
+ "ultima": "2026-12-05T06:47:13-05:00"
 }

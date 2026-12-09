@@ -386,9 +386,26 @@
    "actualizadas": 1,
    "senales": 0,
    "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-09-0650.json",
+   "sellado": "2026-12-09T06:50:02-05:00",
+   "nuevas": 3,
+   "actualizadas": 2,
+   "senales": 2,
+   "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-09-1246.json",
+   "sellado": "2026-12-09T12:46:45-05:00",
+   "nuevas": 2,
+   "actualizadas": 1,
+   "senales": 0,
+   "informes": []
   }
  ],
  "huellas": [
+  "00c2d89f25c8c1efb8d79e2a",
   "0132103a4101ecb62f08446a",
   "01fddfe427fb2670f5c94db7",
   "025f89c4dbdc2be0b57a0976",
@@ -429,6 +446,7 @@
   "2075014a0fcc493101177aa8",
   "21455e9a60f41a33c49e99a3",
   "215a6d7aa7f99739dc4e01d7",
+  "22a26202a503ae9136c05710",
   "22d2403fe4e2d4c5145bb098",
   "22ec7334924e209139d884d2",
   "23221b7e90cbbad678562f3a",
@@ -461,6 +479,7 @@
   "3ed81a6bd7fceca4ffa953ca",
   "4078eaf214913522050bfa24",
   "42042b09eb38bc151d120c66",
+  "4381efb8fdb220822cef25c6",
   "43947ea7718bce1685b6631f",
   "43c94be6770f0f88bd55c9fc",
   "444ce7d452ac8d5058e8c2d5",
@@ -559,6 +578,7 @@
   "94a6f542992c621df25dba6a",
   "95379d44c86898ade3c6be27",
   "96c78dff42683898ab02e422",
+  "983520822a7366e824ee9984",
   "99e43f6861c98e429a7be7db",
   "99e774ef07726fb236977ac8",
   "9c6918e5fb61764854265f5b",
@@ -637,11 +657,13 @@
   "d6d9251febbd8c385ab9b1b4",
   "d7868636dc0fae4715b39133",
   "db38ed2e5ab5b79f3e5dc0b4",
+  "db4d2d8dea15603c80c3613a",
   "dbe174fd08b885d9df1facb1",
   "e0a28a6c23cb152728812bd7",
   "e22367200b6801cb9fc1f019",
   "e22c2dc06f626168e35b8718",
   "e4a34d49c937740d187671de",
+  "e52c0a07db2273b7a0cc6b11",
   "e5913830e7580d011420425d",
   "e6b7ca4ef7fa751db3709a24",
   "e72cf0bc91ca098a04219ae2",
@@ -669,6 +691,7 @@
   "f6d8d4ea77fc2bb713992d84",
   "f709ecca3629912275ed13c2",
   "f7b3049f9dde4825de3d11f5",
+  "fb39a4ba262a863f00b8b151",
   "fb6c97871901ed390c2b6766",
   "fcf6be447e60f76070dfb8b3",
   "fe685e86f1e997cac123be14",
@@ -678,5 +701,5 @@
   "ff07237d525beba4925704f1",
   "ff3ad81dc80b01fade3c8092"
  ],
- "ultima": "2026-12-09T06:46:30-05:00"
+ "ultima": "2026-12-09T12:46:44-05:00"
 }

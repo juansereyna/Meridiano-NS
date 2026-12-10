@@ -410,6 +410,22 @@
    "actualizadas": 0,
    "senales": 0,
    "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-10-0648.json",
+   "sellado": "2026-12-10T06:48:18-05:00",
+   "nuevas": 2,
+   "actualizadas": 2,
+   "senales": 3,
+   "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-10-1246.json",
+   "sellado": "2026-12-10T12:46:01-05:00",
+   "nuevas": 1,
+   "actualizadas": 2,
+   "senales": 0,
+   "informes": []
   }
  ],
  "huellas": [
@@ -444,6 +460,7 @@
   "1a7ea6bb2bff685aeaa8feac",
   "1ac3ef30214887e0c2393760",
   "1b4e52b2b6cb81b27a96b02b",
+  "1cab7d5b4d43d6a38b720178",
   "1cd28883a05df5dbd4213f17",
   "1d82432616b9064da3dcfc4c",
   "1e0d76fb696d33fbcd7aa5f6",
@@ -469,6 +486,7 @@
   "28f025c160020cfe20c482b5",
   "294a19b85619c21fe81cbbf9",
   "2b244016dca31b1ca8b4c6b7",
+  "2dd17fb302e20f14bea98079",
   "2e792b4e54b8125b171ff076",
   "2ea3788e10db9a620d0f3d81",
   "302c1172ab2b7b1676abc5ba",
@@ -492,6 +510,7 @@
   "43947ea7718bce1685b6631f",
   "43c94be6770f0f88bd55c9fc",
   "444ce7d452ac8d5058e8c2d5",
+  "44eb8c16d1cc7c3c2740f154",
   "478be95c28053b2a3bf7cd3c",
   "48f54c354e00e28ce2f452e7",
   "49280b7ad5af17a5eb10610c",
@@ -516,6 +535,7 @@
   "57c1df6e1687fddb100c625d",
   "59abeca2659ee54db174f652",
   "59bfd89507a8bd9044ed502c",
+  "59fe7086bdf21f21d5442053",
   "5af68e9bb4be3b23c3b9c0a7",
   "5b3e74d716c0e1c6f127f7e1",
   "5b3f399d5759883b52939a2d",
@@ -550,6 +570,7 @@
   "72cf728d33f6bb60f92e094c",
   "73a15b0ad34a9d9aa1d6a4f7",
   "73a9c8da8586ce7631e9313f",
+  "74744ee27ce2dfec651c3a69",
   "74ec8dea0ab6c5fa493dfbdd",
   "752a2623236996753bb831f4",
   "7581716df17015b605d489ce",
@@ -683,6 +704,7 @@
   "e84405ea7663bf56a5e5448f",
   "e98ee6b48c82904e67e59219",
   "e9f38593646da9978f45b7e0",
+  "eac2067333a3d7b0123d3c4e",
   "eae614f9b56a03141f4828ed",
   "eb83455254f1b3c52dd1a342",
   "ed2a83cb59c56b534e53995c",
@@ -711,5 +733,5 @@
   "ff07237d525beba4925704f1",
   "ff3ad81dc80b01fade3c8092"
  ],
- "ultima": "2026-12-10T06:46:10-05:00"
+ "ultima": "2026-12-10T12:46:01-05:00"
 }

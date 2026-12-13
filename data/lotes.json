@@ -506,6 +506,22 @@
    "actualizadas": 0,
    "senales": 0,
    "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-13-0648.json",
+   "sellado": "2026-12-13T06:48:45-05:00",
+   "nuevas": 3,
+   "actualizadas": 2,
+   "senales": 2,
+   "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-13-1245.json",
+   "sellado": "2026-12-13T12:45:58-05:00",
+   "nuevas": 0,
+   "actualizadas": 2,
+   "senales": 0,
+   "informes": []
   }
  ],
  "huellas": [
@@ -545,6 +561,7 @@
   "1cd28883a05df5dbd4213f17",
   "1d82432616b9064da3dcfc4c",
   "1e0d76fb696d33fbcd7aa5f6",
+  "1e4eac7a57ba58e0566f3e3a",
   "1e5574dc590f4fff58c6e6f8",
   "20142fcfeb92522072ad28aa",
   "206d88174960663f94942eec",
@@ -572,6 +589,7 @@
   "2e792b4e54b8125b171ff076",
   "2ea3788e10db9a620d0f3d81",
   "302c1172ab2b7b1676abc5ba",
+  "30dd558b09506bb16bcc8230",
   "328471566a7094187b69c002",
   "33fb91a47c64ca44bc1bd146",
   "35bab7186e07679c490f4c14",
@@ -695,6 +713,7 @@
   "938e028a1451c4d3bae2b38e",
   "94a6f542992c621df25dba6a",
   "95379d44c86898ade3c6be27",
+  "95bb1b7637dbd6357aa008d4",
   "96c78dff42683898ab02e422",
   "983520822a7366e824ee9984",
   "99e43f6861c98e429a7be7db",
@@ -729,6 +748,7 @@
   "b62f89c28cd5d91c82d7a405",
   "b6523a0774614c87bba55ba5",
   "b720f87975b2cbf613392be3",
+  "b770f9b571e1eb7537a32621",
   "b77839d8dce10fc40dd1cef0",
   "b89cd946c28bb72ae52928ec",
   "b8bc30e3404eb3afa8d1c1c1",
@@ -764,6 +784,7 @@
   "ca8424205da1faac226a8284",
   "cb4b382ab8f483a36c47c465",
   "cbbeca366c883a0f0777fdd5",
+  "cbe44a2e5dc116a85843a82d",
   "cc82fc8128054c8937c03341",
   "cf5c1ad284a0165029bf764d",
   "d00100dd3daaaa7dfc78899b",
@@ -831,5 +852,5 @@
   "ff07237d525beba4925704f1",
   "ff3ad81dc80b01fade3c8092"
  ],
- "ultima": "2026-12-13T06:46:16-05:00"
+ "ultima": "2026-12-13T12:45:58-05:00"
 }

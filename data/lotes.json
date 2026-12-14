@@ -538,6 +538,26 @@
    "actualizadas": 1,
    "senales": 0,
    "informes": []
+  },
+  {
+   "archivo": "lotes/2026-12-14-0702.json",
+   "sellado": "2026-12-14T07:02:00-05:00",
+   "nuevas": 6,
+   "actualizadas": 1,
+   "senales": 2,
+   "informes": [
+    "2026",
+    "2026-12",
+    "2026-S2"
+   ]
+  },
+  {
+   "archivo": "lotes/2026-12-14-1246.json",
+   "sellado": "2026-12-14T12:46:33-05:00",
+   "nuevas": 1,
+   "actualizadas": 2,
+   "senales": 0,
+   "informes": []
   }
  ],
  "huellas": [
@@ -546,6 +566,7 @@
   "01fddfe427fb2670f5c94db7",
   "025f89c4dbdc2be0b57a0976",
   "02aef213c0116bed5cc35839",
+  "03c26ce2867b26cad0c84c29",
   "04d1fab75562f6c86ac5ade1",
   "050b25e6ed1d8895914a6bf0",
   "075044669d30ab59f40357d4",
@@ -566,6 +587,7 @@
   "1577c749fcc8b0a1daae7a94",
   "15cc09ca5e545335d2934199",
   "16268ecd3d4831be476fb1be",
+  "162f828f78f072906c5ead77",
   "164481fcbfb74b6bb3a72191",
   "1747ec313072d860b3eaefe5",
   "178ee892462a9bc9c35a062a",
@@ -599,6 +621,7 @@
   "28ee1be639fdc1f564ffd5ea",
   "28f025c160020cfe20c482b5",
   "294a19b85619c21fe81cbbf9",
+  "2a50ec26058e70bd06bd9cfe",
   "2a72bddb201a18a9a160990b",
   "2ad2f0ffa58b46cd49fdf262",
   "2b244016dca31b1ca8b4c6b7",
@@ -623,6 +646,7 @@
   "3fbe98b0c1cc6c7c90a24f1f",
   "4078eaf214913522050bfa24",
   "42042b09eb38bc151d120c66",
+  "42ea35007052826450c3833d",
   "4381efb8fdb220822cef25c6",
   "43947ea7718bce1685b6631f",
   "43c94be6770f0f88bd55c9fc",
@@ -652,6 +676,8 @@
   "56d0f3af670b3a66cd488ea7",
   "571475769453cf91c0ce7d13",
   "57c1df6e1687fddb100c625d",
+  "587aa15211b11097bf1c9e83",
+  "59337f8927d6b4c693a1bf53",
   "59abeca2659ee54db174f652",
   "59bfd89507a8bd9044ed502c",
   "59fe7086bdf21f21d5442053",
@@ -664,6 +690,7 @@
   "5c84f93d100f0d256d25b7ea",
   "5c85d00db819434ebb7f701e",
   "5d8fd6d59cf81860da37c9b0",
+  "5df280aa3b9082e86c17865d",
   "5e8dc3b78bf0463753ed4e9b",
   "5ed471560d728119d52f3954",
   "5f7cfbdddd25bf5203ee682a",
@@ -763,6 +790,7 @@
   "b43da231b7055056f797234d",
   "b45aab4c921a4b30f1ab6a79",
   "b5bc12599086546b3525a30f",
+  "b5cea11a9e84454124a0c91f",
   "b62f89c28cd5d91c82d7a405",
   "b6523a0774614c87bba55ba5",
   "b720f87975b2cbf613392be3",
@@ -781,6 +809,7 @@
   "bee2fd6d87f77fa939c92b81",
   "bf1ba49528be8ea3c26b115b",
   "c04cf082ec159344bbfc3e66",
+  "c04d79973de42cd32af44459",
   "c1058674542dec507dfa6924",
   "c128d97568bff787d982eae3",
   "c1291f7c59333c239d3547c0",
@@ -872,5 +901,5 @@
   "ff07237d525beba4925704f1",
   "ff3ad81dc80b01fade3c8092"
  ],
- "ultima": "2026-12-14T06:46:29-05:00"
+ "ultima": "2026-12-14T12:46:33-05:00"
 }
